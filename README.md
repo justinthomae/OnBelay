@@ -2,4 +2,4 @@
 
 Built game served by GitHub Pages at https://onbelay.grudgematchgames.com (online play on).
 
-Source: `OnBelay/` in justinthomae/bcss (commit 53a338a). Built and published by the "Deploy On Belay" workflow in this repository; do not edit the site files by hand.
+Source: `OnBelay/` in justinthomae/bcss (commit b3dff2a). Built and published by the "Deploy On Belay" workflow in this repository; do not edit the site files by hand.
